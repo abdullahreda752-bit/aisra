@@ -1,0 +1,10 @@
+{
+  "input_shape": [
+    16,
+    128
+  ],
+  "output_shape": [
+    27
+  ],
+  "frame_encoding": "2 hand slots x [present, 63 wrist-relative landmarks]"
+}

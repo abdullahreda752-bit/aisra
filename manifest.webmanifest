@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "إشارة — ترجمة لغة الإشارة العربية",
+  "short_name": "إشارة",
+  "lang": "ar-EG",
+  "dir": "rtl",
+  "description": "حروف الأبجدية، وكلمات بلهجتين، وقاموس إشارات. نماذج تجريبية مغلقة الفئات.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0a746d",
+  "background_color": "#f5f8f7",
+  "icons": [
+    {
+      "src": "/ishara-mark-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

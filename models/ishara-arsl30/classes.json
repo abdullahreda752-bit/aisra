@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "source_id": 0,
+    "ar": "ا"
+  },
+  {
+    "index": 1,
+    "source_id": 1,
+    "ar": "ب"
+  },
+  {
+    "index": 2,
+    "source_id": 2,
+    "ar": "ت"
+  },
+  {
+    "index": 3,
+    "source_id": 3,
+    "ar": "ث"
+  },
+  {
+    "index": 4,
+    "source_id": 4,
+    "ar": "ج"
+  },
+  {
+    "index": 5,
+    "source_id": 5,
+    "ar": "ح"
+  },
+  {
+    "index": 6,
+    "source_id": 6,
+    "ar": "خ"
+  },
+  {
+    "index": 7,
+    "source_id": 7,
+    "ar": "د"
+  },
+  {
+    "index": 8,
+    "source_id": 8,
+    "ar": "ذ"
+  },
+  {
+    "index": 9,
+    "source_id": 9,
+    "ar": "ر"
+  },
+  {
+    "index": 10,
+    "source_id": 10,
+    "ar": "ز"
+  },
+  {
+    "index": 11,
+    "source_id": 11,
+    "ar": "س"
+  },
+  {
+    "index": 12,
+    "source_id": 12,
+    "ar": "ش"
+  },
+  {
+    "index": 13,
+    "source_id": 13,
+    "ar": "ص"
+  },
+  {
+    "index": 14,
+    "source_id": 14,
+    "ar": "ض"
+  },
+  {
+    "index": 15,
+    "source_id": 15,
+    "ar": "ط"
+  },
+  {
+    "index": 16,
+    "source_id": 16,
+    "ar": "ظ"
+  },
+  {
+    "index": 17,
+    "source_id": 17,
+    "ar": "ع"
+  },
+  {
+    "index": 18,
+    "source_id": 18,
+    "ar": "غ"
+  },
+  {
+    "index": 19,
+    "source_id": 19,
+    "ar": "ف"
+  },
+  {
+    "index": 20,
+    "source_id": 20,
+    "ar": "ق"
+  },
+  {
+    "index": 21,
+    "source_id": 21,
+    "ar": "ك"
+  },
+  {
+    "index": 22,
+    "source_id": 22,
+    "ar": "ل"
+  },
+  {
+    "index": 23,
+    "source_id": 23,
+    "ar": "م"
+  },
+  {
+    "index": 24,
+    "source_id": 24,
+    "ar": "ن"
+  },
+  {
+    "index": 25,
+    "source_id": 25,
+    "ar": "ه"
+  },
+  {
+    "index": 26,
+    "source_id": 26,
+    "ar": "و"
+  },
+  {
+    "index": 27,
+    "source_id": 27,
+    "ar": "ي"
+  },
+  {
+    "index": 28,
+    "source_id": 28,
+    "ar": "ة"
+  },
+  {
+    "index": 29,
+    "source_id": 29,
+    "ar": "لا"
+  }
+]
